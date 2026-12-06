@@ -3,7 +3,7 @@ $ whoami
 jose tavera — AI engineer, economist, builds products end to end
 
 $ jose --history
-2026  myalter.ai   building Alter Agent
+2026  Alter        Building Alter Agent
 2026  Alero        Lead Product Engineer · MCP over undocumented EHR APIs, LLM-as-a-judge audits
 2024  Quantil      Senior ML Researcher · recsys, forecasting, causal inference
 2023  Mayeutik     independent AI products · hackathon-winning WhatsApp agent
