@@ -1,9 +1,7 @@
-<a href="https://www.josetavera.site/">
-  <picture>
+<picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img src="assets/header-light.svg" alt="Jose Tavera — ML &amp; AI engineer building products end to end" width="100%">
-  </picture>
-</a>
+</picture>
 
 ```console
 $ whoami
@@ -19,6 +17,3 @@ $ jose --history
 $ jose --stack
 python  typescript  pyspark  langgraph  next.js  fastapi  databricks  gcp  azure
 ```
-
-I build with Claude Code. My agent setup is in [dotagents](https://github.com/jl-tavera/dotagents).
-Full record → [josetavera.site](https://www.josetavera.site/)
